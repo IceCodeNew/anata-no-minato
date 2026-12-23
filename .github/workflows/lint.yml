@@ -43,7 +43,7 @@ jobs:
         ruff check .
     # Dockerfile lint
     - name: hadolint
-      uses: reviewdog/action-hadolint@a1cdd83bb88786e06c66709a6c7e0862c4ba575e # v1.57.0
+      uses: reviewdog/action-hadolint@51420894b1014f78e75ada23c1a2732291ffc774 # v1.58.0
       with:
         hadolint_ignore: DL3007 SC2114
         # A new push branch has no pull-request diff for reviewdog to filter,
@@ -54,7 +54,7 @@ jobs:
 
     # misspell
     - name: misspell
-      uses: reviewdog/action-misspell@ebdfc4655a67997a255a63b9e4b71abf32c98e6b # v1.31.1
+      uses: reviewdog/action-misspell@e7d3587f2dc1c4648266ac00a4ab7142273e8300 # v1.31.2
       with:
         locale: "US"
         reporter: ${{ github.event_name == 'pull_request' && 'github-check' || 'local' }}
