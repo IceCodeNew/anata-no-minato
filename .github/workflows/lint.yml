@@ -43,7 +43,7 @@ jobs:
         ruff check .
     # Dockerfile lint
     - name: hadolint
-      uses: reviewdog/action-hadolint@51420894b1014f78e75ada23c1a2732291ffc774 # v1.58.0
+      uses: reviewdog/action-hadolint@bebc46c4913984a56206be1a127c37470bc54b75 # v1.59.0
       with:
         hadolint_ignore: DL3007 SC2114
         # A new push branch has no pull-request diff for reviewdog to filter,
